@@ -1,0 +1,13 @@
+@import "tailwindcss";
+@import "uniwind";
+/* @import 'heroui-native/styles';*/
+@import "./node_modules/heroui-native/src/styles/variables.css";
+@import "./node_modules/heroui-native/src/styles/utilities.css";
+@import "./node_modules/heroui-native/src/styles/theme.css";
+
+@import "./themes/alpha.css";
+/* @import './themes/lavander.css';
+@import './themes/mint.css';
+@import './themes/sky.css'; */
+
+@source "./node_modules/heroui-native/lib";
